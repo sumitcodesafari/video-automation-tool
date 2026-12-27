@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 460">
+  <ellipse cx="210" cy="436" rx="90" ry="18" fill="rgba(62,44,30,0.28)"/>
+  <!-- Large Feathered Wings -->
+  <path d="M168 190 Q52 80 22 178 Q72 220 156 236 Z" fill="#b45309" stroke="#451a03" stroke-width="5"/>
+  <path d="M252 190 Q368 80 398 178 Q348 220 264 236 Z" fill="#b45309" stroke="#451a03" stroke-width="5"/>
+  <path d="M164 202 Q82 128 56 184 Q102 212 158 224 Z" fill="#fbbf24"/>
+  <path d="M256 202 Q338 128 364 184 Q318 212 262 224 Z" fill="#fbbf24"/>
+  <!-- Body & Armor -->
+  <path d="M164 268 L256 268 L266 376 L154 376 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="5"/>
+  <path d="M158 172 L262 172 L252 268 L168 268 Z" fill="#f59e0b" stroke="#78350f" stroke-width="5"/>
+  <rect x="174" y="376" width="24" height="54" rx="10" fill="#d97706" stroke="#78350f" stroke-width="4"/>
+  <rect x="222" y="376" width="24" height="54" rx="10" fill="#d97706" stroke="#78350f" stroke-width="4"/>
+  <!-- Eagle Head & Crown -->
+  <circle cx="210" cy="122" r="42" fill="#fef3c7" stroke="#78350f" stroke-width="5"/>
+  <polygon points="210,124 252,136 210,146" fill="#f59e0b" stroke="#78350f" stroke-width="4"/>
+  <circle cx="196" cy="116" r="5" fill="#1e293b"/><circle cx="222" cy="116" r="5" fill="#1e293b"/>
+  <polygon points="176,88 210,36 244,88" fill="#fde047" stroke="#854d0e" stroke-width="4"/>
+</svg>

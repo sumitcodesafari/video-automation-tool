@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440">
+  <defs>
+    <linearGradient id="htWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e7d3b0"/><stop offset="100%" stop-color="#c8a97e"/></linearGradient>
+    <linearGradient id="htRoof" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d97706"/><stop offset="100%" stop-color="#92400e"/></linearGradient>
+  </defs>
+  <ellipse cx="260" cy="416" rx="220" ry="20" fill="rgba(62,44,30,0.28)"/>
+  <!-- Hut Walls -->
+  <rect x="86" y="200" width="348" height="212" rx="10" fill="url(#htWall)" stroke="#5c361e" stroke-width="6"/>
+  <!-- Wooden Pillars -->
+  <rect x="96" y="200" width="24" height="212" fill="#78350f" stroke="#451a03" stroke-width="4"/>
+  <rect x="400" y="200" width="24" height="212" fill="#78350f" stroke="#451a03" stroke-width="4"/>
+  <!-- Warm Doorway -->
+  <path d="M210 412 L210 282 Q260 242 310 282 L310 412 Z" fill="#451a03" stroke="#f7efdc" stroke-width="5"/>
+  <path d="M222 412 L222 290 Q260 258 298 290 L298 412 Z" fill="#7c2d12" opacity="0.6"/>
+  <!-- Thatched Roof -->
+  <path d="M28 214 Q260 26 492 214 Q260 236 28 214 Z" fill="url(#htRoof)" stroke="#f7efdc" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M74 176 Q260 156 446 176" fill="none" stroke="#b45309" stroke-width="5"/>
+  <path d="M126 130 Q260 112 394 130" fill="none" stroke="#b45309" stroke-width="5"/>
+  <!-- Clay Water Pot outside hut -->
+  <ellipse cx="164" cy="392" rx="24" ry="20" fill="#b45309" stroke="#451a03" stroke-width="4"/>
+  <rect x="154" y="366" width="20" height="10" rx="4" fill="#92400e" stroke="#451a03" stroke-width="3"/>
+</svg>

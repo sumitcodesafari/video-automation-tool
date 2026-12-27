@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+  <ellipse cx="180" cy="232" rx="126" ry="18" fill="rgba(62,44,30,0.24)"/>
+  <circle cx="82" cy="186" r="22" fill="#fff7ed" stroke="#6b4226" stroke-width="4"/>
+  <ellipse cx="170" cy="182" rx="92" ry="52" fill="#e0523c" stroke="#5c2018" stroke-width="5"/>
+  <ellipse cx="242" cy="164" rx="52" ry="44" fill="#f0b27a" stroke="#6b4226" stroke-width="5"/>
+  <ellipse cx="192" cy="134" rx="54" ry="18" transform="rotate(-12 192 134)" fill="#f0b27a" stroke="#6b4226" stroke-width="5"/>
+  <ellipse cx="194" cy="134" rx="36" ry="9" transform="rotate(-12 194 134)" fill="#f9a8d4"/>
+  <path d="M224 158 Q234 166 244 158 M256 158 Q266 166 276 158" fill="none" stroke="#3e2c1e" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="268" cy="176" rx="7" ry="5" fill="#e11d48"/>
+  <text x="275" y="96" font-family="Inter, sans-serif" font-weight="900" font-size="34" fill="#64748b">Z</text>
+  <text x="302" y="68" font-family="Inter, sans-serif" font-weight="900" font-size="26" fill="#94a3b8">z</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440">
+  <defs>
+    <radialGradient id="aura" cx="0.5" cy="0.5" r="0.5"><stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.75"/><stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="180" cy="210" r="175" fill="url(#aura)"/>
+  <!-- Trishul -->
+  <rect x="286" y="70" width="10" height="330" rx="5" fill="#38bdf8"/>
+  <path d="M262 120 Q262 74 291 74 Q320 74 320 120 M291 42 L291 120" fill="none" stroke="#38bdf8" stroke-width="9" stroke-linecap="round"/>
+  <!-- Meditating Silhouette -->
+  <path d="M84 366 Q180 320 276 366 Q244 396 180 396 Q116 396 84 366 Z" fill="#1e3a8a"/>
+  <path d="M126 350 Q138 220 180 210 Q222 220 234 350 Z" fill="#1e3a8a"/>
+  <circle cx="180" cy="166" r="40" fill="#1e3a8a"/>
+  <circle cx="180" cy="118" r="20" fill="#1e3a8a"/>
+  <!-- Crescent Moon -->
+  <path d="M196 112 A14 14 0 1 1 178 100 A10 10 0 1 0 196 112 Z" fill="#fef08a"/>
+</svg>

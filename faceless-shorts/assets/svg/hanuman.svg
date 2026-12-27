@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480">
+  <defs>
+    <linearGradient id="hnSkin" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ea8c48"/><stop offset="100%" stop-color="#c25e21"/></linearGradient>
+    <linearGradient id="hnGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fde047"/><stop offset="100%" stop-color="#ca8a04"/></linearGradient>
+  </defs>
+  <ellipse cx="180" cy="454" rx="88" ry="18" fill="rgba(62,44,30,0.28)"/>
+  <!-- Curved Tail -->
+  <path d="M140 318 Q56 300 54 196 Q54 126 98 112" fill="none" stroke="#c25e21" stroke-width="18" stroke-linecap="round"/>
+  <!-- Golden Mace (Gada) -->
+  <rect x="266" y="138" width="14" height="190" rx="6" fill="url(#hnGold)" stroke="#713f12" stroke-width="4"/>
+  <circle cx="273" cy="116" r="34" fill="url(#hnGold)" stroke="#713f12" stroke-width="5"/>
+  <!-- Legs & Dhoti -->
+  <rect x="136" y="328" width="32" height="114" rx="14" fill="url(#hnSkin)" stroke="#6b2f10" stroke-width="4"/>
+  <rect x="192" y="328" width="32" height="114" rx="14" fill="url(#hnSkin)" stroke="#6b2f10" stroke-width="4"/>
+  <path d="M126 270 L234 270 L246 378 Q180 396 114 378 Z" fill="#f97316" stroke="#7c2d12" stroke-width="5"/>
+  <rect x="124" y="264" width="112" height="20" rx="8" fill="url(#hnGold)" stroke="#713f12" stroke-width="3"/>
+  <!-- Muscular Torso & Glowing Ram Emblem -->
+  <path d="M112 168 Q180 154 248 168 L234 270 L126 270 Z" fill="url(#hnSkin)" stroke="#6b2f10" stroke-width="5"/>
+  <circle cx="180" cy="214" r="28" fill="rgba(254,240,138,0.45)"/>
+  <text x="180" y="222" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="24" fill="#fef08a">राम</text>
+  <!-- Arms -->
+  <path d="M116 178 Q80 220 112 258" fill="none" stroke="url(#hnSkin)" stroke-width="26" stroke-linecap="round"/>
+  <path d="M244 178 Q272 212 272 246" fill="none" stroke="url(#hnSkin)" stroke-width="26" stroke-linecap="round"/>
+  <!-- Head & Crown -->
+  <circle cx="180" cy="116" r="46" fill="url(#hnSkin)" stroke="#6b2f10" stroke-width="5"/>
+  <ellipse cx="180" cy="132" rx="34" ry="22" fill="#fed7aa"/>
+  <circle cx="164" cy="112" r="6" fill="#1e293b"/><circle cx="196" cy="112" r="6" fill="#1e293b"/>
+  <path d="M166 140 Q180 148 194 140" fill="none" stroke="#6b2f10" stroke-width="4" stroke-linecap="round"/>
+  <path d="M174 86 L180 100 L186 86" fill="none" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="142,86 154,44 180,26 206,44 218,86" fill="url(#hnGold)" stroke="#713f12" stroke-width="4"/>
+</svg>

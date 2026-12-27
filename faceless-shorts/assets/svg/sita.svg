@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 460">
+  <defs>
+    <linearGradient id="stSaree" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#b45309"/></linearGradient>
+    <linearGradient id="stSkin" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fde68a"/><stop offset="100%" stop-color="#f5c070"/></linearGradient>
+  </defs>
+  <ellipse cx="150" cy="436" rx="76" ry="15" fill="rgba(62,44,30,0.25)"/>
+  <path d="M98 198 L202 198 L224 420 Q150 434 76 420 Z" fill="url(#stSaree)" stroke="#78350f" stroke-width="4.5"/>
+  <path d="M80 402 Q150 416 220 402" fill="none" stroke="#dc2626" stroke-width="10"/>
+  <path d="M98 184 L202 184 L190 264 L110 264 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="4"/>
+  <path d="M100 184 Q146 218 206 310 L182 324 Q126 244 94 210 Z" fill="#fbbf24" stroke="#92400e" stroke-width="3"/>
+  <path d="M102 196 Q76 242 98 286" fill="none" stroke="url(#stSkin)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M198 196 Q224 242 202 286" fill="none" stroke="url(#stSkin)" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="150" cy="124" r="42" fill="url(#stSkin)" stroke="#78350f" stroke-width="4.5"/>
+  <path d="M108 118 Q150 72 192 118 Q170 96 150 100 Q130 96 108 118 Z" fill="#0f172a"/>
+  <polygon points="128,84 138,62 150,52 162,62 172,84" fill="#facc15" stroke="#78350f" stroke-width="3"/>
+  <circle cx="135" cy="124" r="4.8" fill="#1e293b"/><circle cx="165" cy="124" r="4.8" fill="#1e293b"/>
+  <circle cx="150" cy="110" r="3.5" fill="#dc2626"/>
+  <path d="M137 144 Q150 153 163 144" fill="none" stroke="#78350f" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 460">
+  <defs>
+    <linearGradient id="shSaree" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c2410c"/><stop offset="100%" stop-color="#7c2d12"/></linearGradient>
+    <linearGradient id="shSkin" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d97706"/><stop offset="100%" stop-color="#b45309"/></linearGradient>
+  </defs>
+  <ellipse cx="150" cy="436" rx="76" ry="15" fill="rgba(62,44,30,0.25)"/>
+  <!-- Saree Skirt & Pallu -->
+  <path d="M96 200 L204 200 L226 420 Q150 434 74 420 Z" fill="url(#shSaree)" stroke="#431407" stroke-width="4.5"/>
+  <path d="M78 402 Q150 416 222 402" fill="none" stroke="#facc15" stroke-width="8"/>
+  <path d="M96 186 L204 186 L192 268 L108 268 Z" fill="#ea580c" stroke="#431407" stroke-width="4"/>
+  <!-- Saree Pallu Drape -->
+  <path d="M98 186 Q146 218 206 310 L182 324 Q126 244 92 210 Z" fill="#fb923c" stroke="#7c2d12" stroke-width="3"/>
+  <!-- Arms -->
+  <path d="M100 198 Q74 244 96 288" fill="none" stroke="url(#shSkin)" stroke-width="19" stroke-linecap="round"/>
+  <path d="M200 198 Q226 244 204 288" fill="none" stroke="url(#shSkin)" stroke-width="19" stroke-linecap="round"/>
+  <!-- Elder Silver Hair Bun & Head -->
+  <circle cx="150" cy="84" r="22" fill="#cbd5e1" stroke="#475569" stroke-width="4"/>
+  <circle cx="150" cy="126" r="42" fill="url(#shSkin)" stroke="#451a03" stroke-width="4.5"/>
+  <path d="M108 118 Q150 74 192 118 Q170 98 150 100 Q130 98 108 118 Z" fill="#cbd5e1"/>
+  <!-- Gentle Devotee Face -->
+  <circle cx="135" cy="126" r="4.8" fill="#1e293b"/><circle cx="165" cy="126" r="4.8" fill="#1e293b"/>
+  <circle cx="150" cy="112" r="3.5" fill="#dc2626"/>
+  <path d="M137 146 Q150 155 163 146" fill="none" stroke="#451a03" stroke-width="4" stroke-linecap="round"/>
+</svg>

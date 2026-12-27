@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220">
+  <defs>
+    <linearGradient id="crTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2e7d32"/><stop offset="100%" stop-color="#1b5e20"/></linearGradient>
+    <linearGradient id="crBelly" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#a5d6a7"/><stop offset="100%" stop-color="#66bb6a"/></linearGradient>
+  </defs>
+  <!-- Water Ripples -->
+  <ellipse cx="240" cy="176" rx="200" ry="20" fill="rgba(255,255,255,0.18)"/>
+  <!-- Tail -->
+  <path d="M320 124 Q400 116 456 94 Q420 144 328 156 Z" fill="url(#crTop)" stroke="#f7efdc" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Back Scutes / Ridges -->
+  <polygon points="180,88 196,64 212,88 228,64 244,88 260,64 276,88 292,66 308,90 324,72 340,98" fill="#14532d" stroke="#f7efdc" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Body -->
+  <path d="M150 96 Q245 78 338 106 L336 158 Q240 172 146 158 Z" fill="url(#crTop)" stroke="#f7efdc" stroke-width="4.5"/>
+  <path d="M158 140 Q242 154 324 142 L322 158 Q240 170 154 156 Z" fill="url(#crBelly)"/>
+  <!-- Short Swimming Legs -->
+  <path d="M174 152 Q160 176 142 178" fill="none" stroke="#1b5e20" stroke-width="16" stroke-linecap="round"/>
+  <path d="M286 152 Q298 176 316 178" fill="none" stroke="#1b5e20" stroke-width="16" stroke-linecap="round"/>
+  <!-- Head & Snout (facing left) -->
+  <path d="M24 128 Q84 96 156 96 L156 156 Q86 164 24 144 Z" fill="url(#crTop)" stroke="#f7efdc" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Teeth -->
+  <polygon points="44,143 52,154 60,143 72,143 80,154 88,143 100,143 108,154 116,143" fill="#ffffff"/>
+  <!-- Eye Ridge & Eye -->
+  <circle cx="122" cy="96" r="18" fill="url(#crTop)" stroke="#f7efdc" stroke-width="4"/>
+  <circle cx="122" cy="96" r="11" fill="#fef08a"/>
+  <ellipse cx="120" cy="96" rx="4.5" ry="9" fill="#0f172a"/>
+  <circle cx="118" cy="93" r="2.2" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420">
+  <defs>
+    <linearGradient id="rbFur" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f6c79c"/><stop offset="100%" stop-color="#d98b52"/></linearGradient>
+    <linearGradient id="rbCoat" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e0523c"/><stop offset="100%" stop-color="#9b2c1d"/></linearGradient>
+  </defs>
+  <ellipse cx="160" cy="396" rx="76" ry="16" fill="rgba(62,44,30,0.24)"/>
+  <!-- Fluffy tail -->
+  <circle cx="96" cy="316" r="24" fill="#fff7ed" stroke="#8a5a36" stroke-width="4"/>
+  <!-- Ears -->
+  <ellipse cx="132" cy="86" rx="22" ry="74" transform="rotate(-10 132 86)" fill="url(#rbFur)" stroke="#6b4226" stroke-width="5"/>
+  <ellipse cx="132" cy="88" rx="11" ry="52" transform="rotate(-10 132 88)" fill="#f9a8d4"/>
+  <ellipse cx="192" cy="84" rx="22" ry="74" transform="rotate(10 192 84)" fill="url(#rbFur)" stroke="#6b4226" stroke-width="5"/>
+  <ellipse cx="192" cy="86" rx="11" ry="52" transform="rotate(10 192 86)" fill="#f9a8d4"/>
+  <!-- Legs & feet -->
+  <path d="M126 334 Q112 372 96 386 Q128 394 148 380 L148 334 Z" fill="url(#rbFur)" stroke="#6b4226" stroke-width="5"/>
+  <path d="M188 334 Q204 372 224 386 Q190 394 172 380 L172 334 Z" fill="url(#rbFur)" stroke="#6b4226" stroke-width="5"/>
+  <!-- Tunic / Body -->
+  <path d="M112 222 Q160 208 208 222 L222 336 Q160 352 98 336 Z" fill="url(#rbCoat)" stroke="#5c2018" stroke-width="5"/>
+  <path d="M108 286 Q160 298 212 286" fill="none" stroke="#f59e0b" stroke-width="9" stroke-linecap="round"/>
+  <!-- Arms -->
+  <path d="M114 236 Q78 264 94 294" fill="none" stroke="#d98b52" stroke-width="22" stroke-linecap="round"/>
+  <path d="M206 236 Q242 264 226 294" fill="none" stroke="#d98b52" stroke-width="22" stroke-linecap="round"/>
+  <!-- Head -->
+  <ellipse cx="162" cy="172" rx="56" ry="50" fill="url(#rbFur)" stroke="#6b4226" stroke-width="5"/>
+  <ellipse cx="162" cy="186" rx="34" ry="24" fill="#fde6d2"/>
+  <!-- Eyes & brows -->
+  <ellipse cx="140" cy="164" rx="9" ry="12" fill="#fff" stroke="#3e2c1e" stroke-width="3"/>
+  <circle cx="142" cy="164" r="5" fill="#1e293b"/><circle cx="144" cy="161" r="2" fill="#fff"/>
+  <ellipse cx="184" cy="164" rx="9" ry="12" fill="#fff" stroke="#3e2c1e" stroke-width="3"/>
+  <circle cx="182" cy="164" r="5" fill="#1e293b"/><circle cx="184" cy="161" r="2" fill="#fff"/>
+  <path d="M126 148 Q140 142 150 148" fill="none" stroke="#5c361e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M174 148 Q184 142 198 148" fill="none" stroke="#5c361e" stroke-width="4" stroke-linecap="round"/>
+  <!-- Nose & smile & whiskers -->
+  <ellipse cx="162" cy="180" rx="8" ry="5" fill="#e11d48"/>
+  <path d="M150 192 Q162 202 174 192" fill="none" stroke="#5c361e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M104 176 L132 180 M102 188 L132 186 M192 180 L220 176 M192 186 L222 188" stroke="#6b4226" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260">
+  <defs>
+    <linearGradient id="tShell" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4d7c4f"/><stop offset="100%" stop-color="#274e2a"/></linearGradient>
+    <linearGradient id="tSkin" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#84a955"/><stop offset="100%" stop-color="#557532"/></linearGradient>
+  </defs>
+  <ellipse cx="165" cy="236" rx="115" ry="16" fill="rgba(62,44,30,0.24)"/>
+  <!-- Tail -->
+  <path d="M58 184 L32 192 L60 198 Z" fill="url(#tSkin)" stroke="#2d3e1e" stroke-width="4"/>
+  <!-- Legs -->
+  <path d="M88 186 Q78 220 96 226 L124 226 Q130 202 120 186 Z" fill="url(#tSkin)" stroke="#2d3e1e" stroke-width="5"/>
+  <path d="M188 186 Q180 220 198 226 L226 226 Q232 202 220 186 Z" fill="url(#tSkin)" stroke="#2d3e1e" stroke-width="5"/>
+  <!-- Neck & Wise Head -->
+  <path d="M222 164 Q264 156 280 124" fill="none" stroke="url(#tSkin)" stroke-width="32" stroke-linecap="round"/>
+  <ellipse cx="286" cy="118" rx="36" ry="28" fill="url(#tSkin)" stroke="#2d3e1e" stroke-width="5"/>
+  <circle cx="296" cy="108" r="8" fill="#fff" stroke="#2d3e1e" stroke-width="2.5"/>
+  <circle cx="298" cy="108" r="4" fill="#1e293b"/>
+  <path d="M276 130 Q296 138 312 128" fill="none" stroke="#2d3e1e" stroke-width="4" stroke-linecap="round"/>
+  <!-- Domed Shell -->
+  <path d="M56 184 C56 76 244 76 244 184 Z" fill="url(#tShell)" stroke="#1e3a1e" stroke-width="6"/>
+  <!-- Shell Pattern -->
+  <polygon points="150,98 184,122 172,162 128,162 116,122" fill="#3a663d" stroke="#d9c38c" stroke-width="4"/>
+  <path d="M72 176 L116 144 M228 176 L184 144 M150 98 L150 78" stroke="#d9c38c" stroke-width="4"/>
+  <!-- Rim -->
+  <path d="M48 184 Q150 198 252 184" fill="none" stroke="#d9c38c" stroke-width="14" stroke-linecap="round"/>
+</svg>

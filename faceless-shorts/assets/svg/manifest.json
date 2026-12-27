@@ -1,0 +1,29 @@
+{
+  "assets": [
+    { "id": "rabbit", "file": "rabbit.svg", "category": "animal", "face": { "x": 0.5, "y": 0.42, "r": 0.14 } },
+    { "id": "rabbit_sleeping", "file": "rabbit_sleeping.svg", "category": "animal" },
+    { "id": "turtle", "file": "turtle.svg", "category": "animal", "face": { "x": 0.8, "y": 0.42, "r": 0.09 } },
+    { "id": "monkey", "file": "monkey.svg", "category": "animal", "face": { "x": 0.5, "y": 0.34, "r": 0.17 } },
+    { "id": "crocodile", "file": "crocodile.svg", "category": "animal", "face": { "x": 0.25, "y": 0.44, "r": 0.08 } },
+    { "id": "lion", "file": "lion.svg", "category": "animal", "face": { "x": 0.5, "y": 0.32, "r": 0.14 } },
+    { "id": "bird", "file": "bird.svg", "category": "animal", "face": { "x": 0.65, "y": 0.50, "r": 0.14 } },
+    { "id": "hanuman", "file": "hanuman.svg", "category": "mythology", "face": { "x": 0.5, "y": 0.24, "r": 0.13 } },
+    { "id": "krishna", "file": "krishna.svg", "category": "mythology", "face": { "x": 0.5, "y": 0.25, "r": 0.13 } },
+    { "id": "ram", "file": "ram.svg", "category": "mythology", "face": { "x": 0.5, "y": 0.24, "r": 0.14 } },
+    { "id": "lakshman", "file": "lakshman.svg", "category": "mythology", "face": { "x": 0.5, "y": 0.25, "r": 0.13 } },
+    { "id": "shabri", "file": "shabri.svg", "category": "mythology", "face": { "x": 0.5, "y": 0.27, "r": 0.14 } },
+    { "id": "sita", "file": "sita.svg", "category": "mythology", "face": { "x": 0.5, "y": 0.27, "r": 0.14 } },
+    { "id": "rishi", "file": "rishi.svg", "category": "mythology", "face": { "x": 0.5, "y": 0.26, "r": 0.14 } },
+    { "id": "garuda", "file": "garuda.svg", "category": "mythology" },
+    { "id": "mahadev_silhouette", "file": "mahadev_silhouette.svg", "category": "mythology" },
+    { "id": "human_hero", "file": "human_hero.svg", "category": "human", "face": { "x": 0.5, "y": 0.27, "r": 0.15 } },
+    { "id": "human_king", "file": "human_king.svg", "category": "human", "face": { "x": 0.5, "y": 0.27, "r": 0.15 } },
+    { "id": "human_sage", "file": "human_sage.svg", "category": "human", "face": { "x": 0.5, "y": 0.27, "r": 0.15 } },
+    { "id": "tree_oak", "file": "tree_oak.svg", "category": "scenery_prop" },
+    { "id": "hut_ashram", "file": "hut_ashram.svg", "category": "scenery_prop" },
+    { "id": "berries_basket", "file": "berries_basket.svg", "category": "scenery_prop" },
+    { "id": "palace_arch", "file": "palace_arch.svg", "category": "scenery_prop" },
+    { "id": "temple_gate", "file": "temple_gate.svg", "category": "scenery_prop" },
+    { "id": "finish_banner", "file": "finish_banner.svg", "category": "scenery_prop" }
+  ]
+}

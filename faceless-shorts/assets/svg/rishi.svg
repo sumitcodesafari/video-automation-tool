@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 470">
+  <defs>
+    <linearGradient id="rsRobe" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ea580c"/><stop offset="100%" stop-color="#9a3412"/></linearGradient>
+    <linearGradient id="rsSkin" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f5c070"/><stop offset="100%" stop-color="#d97706"/></linearGradient>
+  </defs>
+  <ellipse cx="150" cy="444" rx="76" ry="15" fill="rgba(62,44,30,0.25)"/>
+  <!-- Wooden Staff -->
+  <line x1="234" y1="126" x2="234" y2="442" stroke="#78350f" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="234" cy="124" r="14" fill="#a16207" stroke="#451a03" stroke-width="4"/>
+  <!-- Robe -->
+  <path d="M96 184 L204 184 L222 430 Q150 444 78 430 Z" fill="url(#rsRobe)" stroke="#431407" stroke-width="4.5"/>
+  <path d="M100 184 L200 286 L180 302 L96 212 Z" fill="#fb923c" stroke="#7c2d12" stroke-width="3"/>
+  <!-- Arms -->
+  <path d="M102 196 Q76 240 98 282" fill="none" stroke="url(#rsSkin)" stroke-width="19" stroke-linecap="round"/>
+  <path d="M198 196 Q226 228 234 256" fill="none" stroke="url(#rsSkin)" stroke-width="19" stroke-linecap="round"/>
+  <!-- Head, Topknot & White Beard -->
+  <circle cx="150" cy="68" r="18" fill="#cbd5e1" stroke="#475569" stroke-width="3.5"/>
+  <circle cx="150" cy="120" r="42" fill="url(#rsSkin)" stroke="#78350f" stroke-width="4.5"/>
+  <path d="M108 112 Q150 68 192 112 Q170 92 150 96 Q130 92 108 112 Z" fill="#cbd5e1"/>
+  <path d="M116 134 Q150 226 184 134 Q166 146 150 146 Q134 146 116 134 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="3"/>
+  <circle cx="135" cy="118" r="4.8" fill="#1e293b"/><circle cx="165" cy="118" r="4.8" fill="#1e293b"/>
+  <path d="M140 136 Q150 142 160 136" fill="none" stroke="#475569" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
